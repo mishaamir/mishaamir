@@ -4,6 +4,14 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=mishaamir&label=Profile+Views&color=7952B3&style=for-the-badge)
 
+![Visitors](https://komarev.com/ghpvc/?username=mishaamir&label=Visitors+%F0%9F%91%80&color=ff69b4&style=for-the-badge)
+
+![Profile visits](https://komarev.com/ghpvc/?username=mishaamir&label=Profile+Visits&color=blueviolet&style=flat-square)
+
+![Devs stopped by](https://komarev.com/ghpvc/?username=mishaamir&label=Devs+Stopped+By+%E2%9C%A8&color=0e75b6&style=plastic)
+
+![Views](https://komarev.com/ghpvc/?username=mishaamir&label=VIEWS&style=pixel)
+
 I'm a Software Engineering student with a passion for full stack web development. My journey started with frontend development — building responsive interfaces with HTML, CSS, and JavaScript — and expanded into backend development with PHP and MySQL. I enjoy every stage of the development process, from designing databases to crafting user-friendly interfaces.
 
 ---
