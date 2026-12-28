@@ -2,6 +2,8 @@
 
 ### Full Stack PHP Developer | Building Clean & Functional Web Applications
 
+![Profile views](https://komarev.com/ghpvc/?username=mishaamir&label=Profile+Views&color=7952B3&style=for-the-badge)
+
 I'm a Software Engineering student with a passion for full stack web development. My journey started with frontend development — building responsive interfaces with HTML, CSS, and JavaScript — and expanded into backend development with PHP and MySQL. I enjoy every stage of the development process, from designing databases to crafting user-friendly interfaces.
 
 ---
